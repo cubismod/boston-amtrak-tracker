@@ -12,7 +12,7 @@
     "@types/koa": "3.0.3",
     "@types/koa__cors": "5.0.1",
     "@types/koa__router": "15.0.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.7",
     "@typescript-eslint/parser": "8.74.0",
     "eslint": "10.15.0",
     "eslint-config-prettier": "10.1.8",
