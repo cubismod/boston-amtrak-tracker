@@ -189,8 +189,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       '@koa/router':
-        specifier: ^15.0.0
-        version: 15.7.2(koa@3.3.1)(supports-color@5.5.0)
+        specifier: ^16.0.0
+        version: 16.0.0(koa@3.3.1)(supports-color@5.5.0)
       '@turf/turf':
         specifier: ^7.2.0
         version: 7.5.1
@@ -360,9 +360,9 @@ packages:
     resolution: {integrity: sha512-x/iUDjcS90W69PryLDIMgFyV21YLTnG9zOpPXS7Bkt2b8AsY3zZsIpOLBkYr9fBcF3HbkKaER5hOBZLfpLgYNw==}
     engines: {node: '>= 14.0.0'}
 
-  '@koa/router@15.7.2':
-    resolution: {integrity: sha512-YN+6mf/K1IWf9x9xCLU1WDSisg76l0SWiRK9GFUuwTbPlgQv5ZyGAwCsPJmqB4ktekFgF1jmGwKObeplUpHs3Q==}
-    engines: {node: '>= 18'}
+  '@koa/router@16.0.0':
+    resolution: {integrity: sha512-IGdtvtgC7+uug+74o2DrPXLd25IQxAB0qeQCTox3RFYMlEAmcADLQNmZIusCMfvFLdoGxtcEHUwFF+jHCvZ9tg==}
+    engines: {node: '>= 22'}
     peerDependencies:
       koa: ^2.0.0 || ^3.0.0
 
@@ -2018,7 +2018,7 @@ snapshots:
     dependencies:
       vary: 1.1.2
 
-  '@koa/router@15.7.2(koa@3.3.1)(supports-color@5.5.0)':
+  '@koa/router@16.0.0(koa@3.3.1)(supports-color@5.5.0)':
     dependencies:
       debug: 4.4.3(supports-color@5.5.0)
       http-errors: 2.0.1
@@ -3249,7 +3249,7 @@ snapshots:
 
   '@types/koa__router@15.0.0(koa@3.3.1)(supports-color@5.5.0)':
     dependencies:
-      '@koa/router': 15.7.2(koa@3.3.1)(supports-color@5.5.0)
+      '@koa/router': 16.0.0(koa@3.3.1)(supports-color@5.5.0)
     transitivePeerDependencies:
       - koa
       - supports-color
